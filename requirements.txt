@@ -1,0 +1,6 @@
+anthropic
+arize-otel
+openinference-instrumentation
+openinference-instrumentation-anthropic
+opentelemetry-api
+opentelemetry-sdk
